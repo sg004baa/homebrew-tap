@@ -1,25 +1,25 @@
 class Rusting < Formula
   desc "A terminal API client for organizing and sending HTTP requests"
   homepage "https://github.com/sg004baa/rusting"
-  version "0.3.0"
+  version "0.3.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/sg004baa/rusting/releases/download/v0.3.0/rusting-aarch64-apple-darwin.tar.xz"
-      sha256 "10f8d8327acfcf0dca9842bace4a7395cce41226b15adb53cc26940d83face60"
+      url "https://github.com/sg004baa/rusting/releases/download/v0.3.1/rusting-aarch64-apple-darwin.tar.xz"
+      sha256 "19d45b8996eff1d7b840f2cfbec85725deadfe71269cbeec823de6a5e8ed560a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sg004baa/rusting/releases/download/v0.3.0/rusting-x86_64-apple-darwin.tar.xz"
-      sha256 "0a56e59c502fd4bfa529f59aefaa4467863a991dc85793560ea11aeb07319bf3"
+      url "https://github.com/sg004baa/rusting/releases/download/v0.3.1/rusting-x86_64-apple-darwin.tar.xz"
+      sha256 "a1cf9ddd96fed917ee3730422b636c0a0a4ea19440066fb5e954ae1d519d7523"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/sg004baa/rusting/releases/download/v0.3.0/rusting-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "686ce22c5d7487d6ebf4fc97164f6ba84257b2dc46b6eacbf361e13f3297787e"
+      url "https://github.com/sg004baa/rusting/releases/download/v0.3.1/rusting-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "c6d5f6c64dd11a3bfc37cb8cabfb08ef29e00a12a707fff239246f6862f8ef16"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sg004baa/rusting/releases/download/v0.3.0/rusting-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "e374fef1a847deadb2e63cce2020fa9a4bfa8d76b8e96bc76dcfed5bbce15ff6"
+      url "https://github.com/sg004baa/rusting/releases/download/v0.3.1/rusting-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "bbc0705f99e4979332eb9471b3cf8078d13241e8cb1bda2ea618d0a38eb2d95c"
     end
   end
   license "Apache-2.0"
