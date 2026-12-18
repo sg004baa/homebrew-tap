@@ -1,25 +1,25 @@
 class Sabiql < Formula
   desc "Fast, safe-by-design, Vim-first DB TUI with ER diagrams"
-  homepage "https://github.com/sg004baa/sabiql"
-  version "3.0.3"
+  homepage "https://github.com/sg004baa/sabiql#readme"
+  version "3.4.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/sg004baa/sabiql/releases/download/v3.0.3/sabiql-aarch64-apple-darwin.tar.xz"
-      sha256 "a72bd5272ec3465d6b9f9c99322a8a472734a4b5929287b5e232aa19ad25d28a"
+      url "https://github.com/sg004baa/sabiql/releases/download/v3.4.0/sabiql-aarch64-apple-darwin.tar.xz"
+      sha256 "6a9d46175ffdf9869b5c6c1ff600cefaa75b81695b00eb44a269a4c49fa831b7"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sg004baa/sabiql/releases/download/v3.0.3/sabiql-x86_64-apple-darwin.tar.xz"
-      sha256 "2b6afc4e81323dc90abe07e4eb7ec88fe072f5779c74e85df9e4333fcd536162"
+      url "https://github.com/sg004baa/sabiql/releases/download/v3.4.0/sabiql-x86_64-apple-darwin.tar.xz"
+      sha256 "fd79702baacc29e185f9c33448fb795f449e9c3a4cbb4a309bc91e6571e3621c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/sg004baa/sabiql/releases/download/v3.0.3/sabiql-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "74309ca2bff787e6e36282ae63699fd98dbbf28bbabd199c8bb813d97a92d4af"
+      url "https://github.com/sg004baa/sabiql/releases/download/v3.4.0/sabiql-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "316298f66277a0ab63b0c2d2b5eba996d4c05e2ea41fe83618f80562680099a9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sg004baa/sabiql/releases/download/v3.0.3/sabiql-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "4d2da39f7fb11933b5a77d55334b73212118d4fb59c5d8692266d44fa53ea50a"
+      url "https://github.com/sg004baa/sabiql/releases/download/v3.4.0/sabiql-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "5ddca44328c87c9c702f4be67a2a9a15ae847a674951e4ecc5b9c52e7e1cc4e3"
     end
   end
   license "MIT"
