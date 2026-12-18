@@ -1,25 +1,25 @@
 class SabiqlRedis < Formula
   desc "A driver-less TUI for browsing Redis keys"
   homepage "https://github.com/sg004baa/sabiql"
-  version "3.0.3"
+  version "3.4.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/sg004baa/sabiql/releases/download/v3.0.3/sabiql-redis-aarch64-apple-darwin.tar.xz"
-      sha256 "aa502bcbb2a2984b07b2c15acc3025e91fc5416b14de046f36d43734b175aae0"
+      url "https://github.com/sg004baa/sabiql/releases/download/v3.4.0/sabiql-redis-aarch64-apple-darwin.tar.xz"
+      sha256 "eb376b89b6f3fc11d1b673fbed5d206f4e40308a1673eb92b67247e50732631e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sg004baa/sabiql/releases/download/v3.0.3/sabiql-redis-x86_64-apple-darwin.tar.xz"
-      sha256 "bbbd5bd3afc922046edf3230a7c3700fdae90c791544545aff72799a78664cd6"
+      url "https://github.com/sg004baa/sabiql/releases/download/v3.4.0/sabiql-redis-x86_64-apple-darwin.tar.xz"
+      sha256 "663aecfc22a8c46bb953fccff808630a72df38aa0b1a25e795f81e0474dcebac"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/sg004baa/sabiql/releases/download/v3.0.3/sabiql-redis-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "077c5600b4f0d304b0994ca0e89647b8b1d990d044863656d666581d336b1fa6"
+      url "https://github.com/sg004baa/sabiql/releases/download/v3.4.0/sabiql-redis-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "da611c2507778726634dd75b34853a226482aa56fb93a1af569471dcd969418b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sg004baa/sabiql/releases/download/v3.0.3/sabiql-redis-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "d9bdb565adcd8ae5de7ccc5ab487cafbf8aa670b25b1aa4bc3fa17d6c815ec38"
+      url "https://github.com/sg004baa/sabiql/releases/download/v3.4.0/sabiql-redis-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "00034bb6cf0dbf33dfd17f5dfdc1e4ae6537fb6d887d845490a10ecb36fa18f7"
     end
   end
   license "MIT"
